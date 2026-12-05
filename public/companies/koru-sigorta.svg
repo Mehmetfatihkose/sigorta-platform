@@ -1,0 +1,5 @@
+<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="120" rx="24" fill="#0F3D6E"/>
+  <path d="M60 22L88 34V58C88 77.5 76 93.5 60 99C44 93.5 32 77.5 32 58V34L60 22Z" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-width="4"/>
+  <text x="60" y="66" fill="white" font-size="22" font-weight="900" text-anchor="middle" font-family="Arial, sans-serif" letter-spacing="1">KORU</text>
+</svg>

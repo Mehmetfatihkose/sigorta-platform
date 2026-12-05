@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 175" fill="none">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=Montserrat:wght@800;900&amp;display=swap');
+      .brand-title { font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 900; }
+      .brand-sigorta { font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 900; fill: #00A3E0; }
+      .brand-slogan { font-family: 'Caveat', 'Segoe Script', 'Brush Script MT', cursive, sans-serif; font-weight: 700; font-style: italic; }
+    </style>
+  </defs>
+
+  <!-- TOP ROW: Concentric Rings + CMN + Divider + Brand Name -->
+  <!-- Concentric Rings (Cyan) -->
+  <g stroke="#00A3E0" fill="none" stroke-width="6" stroke-linecap="round">
+    <path d="M 95,15 A 50,50 0 1,0 140,36" />
+    <path d="M 95,27 A 38,38 0 1,0 130,44" />
+    <path d="M 95,39 A 26,26 0 1,0 120,51" />
+    <path d="M 95,51 A 14,14 0 1,0 108,57" />
+  </g>
+
+  <!-- CMN Brand Vector Letters (White) -->
+  <!-- 'C' -->
+  <path d="M 72,44 C 68,36 60,32 50,32 C 35,32 24,44 24,65 C 24,87 35,99 50,99 C 60,99 68,94 72,86 L 56,86 C 55,89 51,91 47,91 C 40,91 35,83 35,65 C 35,48 40,40 47,40 C 51,40 55,42 56,44 Z" fill="#FFFFFF" />
+
+  <!-- 'M' with downward facet -->
+  <path d="M 75,33 L 88,33 L 104,78 L 120,33 L 133,33 L 133,98 L 121,98 L 121,52 L 107,91 L 101,91 L 87,52 L 87,98 L 75,98 Z" fill="#FFFFFF" />
+  <polygon points="104,103 96,86 112,86" fill="#FFFFFF" />
+
+  <!-- 'N' -->
+  <path d="M 141,33 L 153,33 L 174,75 L 174,33 L 186,33 L 186,98 L 174,98 L 153,56 L 153,98 L 141,98 Z" fill="#FFFFFF" />
+
+  <!-- Vertical Cyan Divider Line -->
+  <line x1="198" y1="18" x2="198" y2="114" stroke="#00A3E0" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Right Text Column: GLOBAL / SİGORTA / ARACILIK / HİZMETLERİ -->
+  <g fill="#FFFFFF" class="brand-title">
+    <text x="214" y="38" font-size="18" letter-spacing="3.5">GLOBAL</text>
+    <text x="214" y="62" font-size="18" letter-spacing="3" class="brand-sigorta">SİGORTA</text>
+    <text x="214" y="86" font-size="18" letter-spacing="2.5">ARACILIK</text>
+    <text x="214" y="110" font-size="17" letter-spacing="1.5">HİZMETLERİ</text>
+  </g>
+
+  <!-- BOTTOM ROW: "Güvende Tutar" Slogan in Vibrant Sky Blue, Centered Underneath -->
+  <g fill="#38BDF8" class="brand-slogan" font-size="38">
+    <text x="230" y="156" text-anchor="middle">Güvende Tutar</text>
+  </g>
+</svg>

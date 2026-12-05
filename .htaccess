@@ -1,0 +1,24 @@
+# ====================================================================
+# cPanel Apache & LiteSpeed Reverse Proxy for Next.js (Port 3000)
+# CMN Global Sigorta - cmnglobalsigortaa.com
+# ====================================================================
+
+<IfModule LiteSpeed>
+CacheLookup off
+</IfModule>
+
+<IfModule mod_headers.c>
+Header set Cache-Control "no-cache, no-store, must-revalidate"
+</IfModule>
+
+RewriteEngine On
+
+# 1. Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# 2. Reverse Proxy to Next.js App running on port 3000
+RewriteRule ^$ http://127.0.0.1:3000/ [P,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ http://127.0.0.1:3000/$1 [P,L]

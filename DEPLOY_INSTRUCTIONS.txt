@@ -1,0 +1,39 @@
+====================================================================
+CMN GLOBAL SİGORTA - cPanel / Linux Sunucu Kurulum Rehberi
+Domain: cmnglobalsigortaa.com
+====================================================================
+
+1. ADIM: Node.js 20 Kurulumu (cPanel Terminal'de çalıştırın)
+------------------------------------------------------------
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+source ~/.bashrc
+nvm install 20
+nvm use 20
+node -v
+
+
+2. ADIM: PM2 (Arka Plan Servis Yöneticisi) Kurulumu
+------------------------------------------------------------
+npm install -g pm2
+
+
+3. ADIM: Paketleri Yükleme ve Üretim Derlemesi (Build)
+------------------------------------------------------------
+# Bu klasörün içine girin ve çalıştırın:
+npm install
+npm run build
+
+
+4. ADIM: Sitenizi PM2 ile 7/24 Başlatma
+------------------------------------------------------------
+pm2 start npm --name "cmn-sigorta" -- start -- -p 3000
+pm2 save
+
+
+5. ADIM: cPanel .htaccess Ayarı
+------------------------------------------------------------
+Proje içerisindeki hazır `.htaccess` dosyasını `public_html` klasörüne kopyalayın.
+Bu işlem www.cmnglobalsigortaa.com adresine gelen tüm trafiği otomatik olarak Node.js (Port 3000) uygulamasına yönlendirir.
+
+Tebrikler! Siteniz tüm sayfaları, 32 şirket logosu ve admin paneliyle 7/24 yayındadır.
+====================================================================

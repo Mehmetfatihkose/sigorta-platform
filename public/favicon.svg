@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1E38" />
+      <stop offset="50%" stop-color="#091322" />
+      <stop offset="100%" stop-color="#040A14" />
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#00A3E0" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="whiteGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Squircle with subtle border -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="6" />
+  <rect x="24" y="24" width="464" height="464" rx="100" fill="none" stroke="url(#cyanGrad)" stroke-width="2" stroke-opacity="0.45" />
+
+  <!-- Concentric Rings (Cyan) -->
+  <g stroke="url(#cyanGrad)" fill="none" stroke-width="20" stroke-linecap="round">
+    <path d="M 256,58 A 148,148 0 1,0 392,136" />
+    <path d="M 256,96 A 110,110 0 1,0 358,154" />
+    <path d="M 256,134 A 72,72 0 1,0 324,172" />
+    <path d="M 256,172 A 34,34 0 1,0 288,190" />
+  </g>
+
+  <!-- CMN Brand Vector Letters (Bold Crisp White) -->
+  <g fill="url(#whiteGrad)">
+    <!-- 'C' -->
+    <path d="M 172,230 C 158,206 134,192 102,192 C 58,192 28,230 28,290 C 28,350 58,388 102,388 C 134,388 158,374 172,350 L 134,350 C 126,360 115,366 102,366 C 74,366 54,338 54,290 C 54,242 74,214 102,214 C 115,214 126,220 134,230 Z" />
+
+    <!-- 'M' with downward facet -->
+    <path d="M 186,196 L 222,196 L 256,310 L 290,196 L 326,196 L 326,384 L 298,384 L 298,254 L 268,360 L 244,360 L 214,254 L 214,384 L 186,384 Z" />
+    <polygon points="256,396 238,348 274,348" fill="#38BDF8" />
+
+    <!-- 'N' -->
+    <path d="M 342,196 L 372,196 L 428,322 L 428,196 L 456,196 L 456,384 L 428,384 L 370,256 L 370,384 L 342,384 Z" />
+  </g>
+
+  <!-- Center Bottom Brand Shield Indicator -->
+  <circle cx="256" cy="442" r="7" fill="#38BDF8" />
+</svg>

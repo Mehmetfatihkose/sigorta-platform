@@ -1,0 +1,6 @@
+<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="120" rx="24" fill="#1B6B3A"/>
+  <path d="M62 22C44 24 34 40 34 56C34 68 44 76 58 76C72 76 84 64 84 46C84 32 74 22 62 22Z" fill="white"/>
+  <path d="M62 32C50 38 44 48 46 58C48 66 56 68 62 66C62 52 68 42 76 36C72 32 67 31 62 32Z" fill="#F97316"/>
+  <text x="60" y="98" fill="white" font-size="18" font-weight="900" text-anchor="middle" font-family="Arial, sans-serif" letter-spacing="0.5">DOĞA</text>
+</svg>

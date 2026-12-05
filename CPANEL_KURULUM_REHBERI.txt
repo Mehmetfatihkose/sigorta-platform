@@ -1,0 +1,32 @@
+================================================================================
+  CMN GLOBAL SIGORTA - CPANEL KURULUM REHBERI (NODE.JS)
+================================================================================
+
+1. DOSYALARI CPANEL'E YUKLEME:
+   - cpanel-sigorta-deploy.zip dosyasini cPanel Dosya Yoneticisi (File Manager)
+     uzerinden sitenizin dizinine (ornegin /home/kullaniciadi/sigorta veya public_html)
+     yukleyin ve 'Extract' (Cikart) yapin.
+
+2. CPANEL NODE.JS APP OLUSTURMA (Setup Node.js App):
+   - cPanel ana sayfasindan "Setup Node.js App" menusune girin.
+   - "Create Application" butonuna tiklayin.
+   - Node.js Version: 18.x, 20.x veya 22.x secin (20.x onerilir).
+   - Application Mode: Production secin.
+   - Application Root: Dosyalari cikardiginiz klasor yolu (orn: sigorta).
+   - Application URL: Sitenizin alan adi (orn: cmnglobalsigorta.com).
+   - Application Startup File: server.js yazin.
+   - "Create" butonuna basin.
+
+3. PAKETLERI KURMA (NPM INSTALL):
+   - Sayfanin ust kisminda beliren "Run NPM Install" butonuna basin.
+   - (Paketler otomatik olarak sunucuya kurulacaktir).
+
+4. UYGULAMAYI BASLATMA:
+   - "Restart" veya "Start Application" butonuna basin.
+   - Siteniz ve Admin Paneliniz canliya alinmistir!
+
+================================================================================
+Admin Paneli: https://siteniz.com/admin
+Giris Sifresi: admin123
+WhatsApp Bildirimleri: /admin/whatsapp uzerinden Green API / UltraMsg ayarlanabilir.
+================================================================================
